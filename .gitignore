@@ -1,0 +1,17 @@
+# Python caches & notebooks
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Matplotlib cache
+eda_outputs/.mplcache/
+
+# Large binary model artifact (>100 MB GitHub limit; regenerate via `python -m src.train --ensemble-only`)
+models/*.pkl
+models/*.cbm
+
+# OS files
+.DS_Store
+Thumbs.db

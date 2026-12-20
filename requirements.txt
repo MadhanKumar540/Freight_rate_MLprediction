@@ -1,0 +1,17 @@
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.0,<3
+scikit-learn>=1.5
+scipy>=1.11
+seaborn>=0.13
+catboost>=1.2
+lightgbm>=4.0
+xgboost>=2.0
+nbformat>=5.10
+scikit-learn>=1.5
+scipy>=1.11
+seaborn>=0.13
+catboost>=1.2
+lightgbm>=4.0
+xgboost>=2.0
+nbformat>=5.10
